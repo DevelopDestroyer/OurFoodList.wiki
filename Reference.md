@@ -9,9 +9,9 @@ https://victorydntmd.tistory.com/308
 https://developers.naver.com/docs/search/local/
 ### NAVER : MAP API (1day, 200000 call)
 https://navermaps.github.io/maps.js/docs/index.html
-### KAKAO : MAP API (1day, 300000 call)
+### KAKAO : MAP API (1day, 300000 call, dev guide is perfect)
 http://apis.map.kakao.com/web/guide/
-### Google : MAP API (payment required.. : 200,000 won credit free when creating an account.)
+### Google : MAP API (payment required.. : 200,000won credit free when creating an account.)
 https://cloud.google.com/maps-platform/?hl=ko
 
 
