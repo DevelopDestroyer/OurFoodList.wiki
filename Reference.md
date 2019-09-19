@@ -5,7 +5,7 @@ https://sanghoon9939.tistory.com/52
 https://victorydntmd.tistory.com/308
 
 # API
-### NAVER : local API
+### NAVER : local API (1day, 25000 call)
 https://developers.naver.com/docs/search/local/
 ### NAVER : MAP API (1day, 200000 call)
 https://navermaps.github.io/maps.js/docs/index.html
