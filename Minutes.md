@@ -1,4 +1,5 @@
 # Kickoff
+### Offline Meeting
 ### 2019.09.16
 * 기능명세 
   - 로그인/회원가입 
