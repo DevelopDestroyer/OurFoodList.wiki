@@ -1,6 +1,5 @@
 # Kickoff
-### Offline Meeting
-### 2019.09.16
+### Offline Meeting / 2019.09.16
 * 기능명세 
   - 로그인/회원가입 
     - 만들고 구글 or 카카오 연동 
