@@ -1,3 +1,7 @@
+# Dev Enviroment Setting
+### How to setup LAMP
+https://lhh3520.tistory.com/290
+
 # Elastic search
 ### Installing in a Windows OS
 https://sanghoon9939.tistory.com/52
