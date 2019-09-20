@@ -1,6 +1,12 @@
 # Dev Enviroment Setting
 ### How to setup LAMP
 https://lhh3520.tistory.com/290
+https://m.blog.naver.com/PostView.nhn?blogId=kimmingul&logNo=221057236518&proxyReferer=https%3A%2F%2Fwww.google.com%2F
+https://www.cyberciti.biz/faq/how-to-install-php-7-2-on-centos-7-rhel-7/
+### Where is PHP path in Linux system
+https://zetawiki.com/wiki/Php.ini%EC%9D%98_%EC%9C%84%EC%B9%98
+### Setting for file upload at PHP
+https://mkwilson.tistory.com/114
 
 # Elastic search
 ### Installing in a Windows OS
