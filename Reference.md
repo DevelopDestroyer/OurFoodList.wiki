@@ -7,6 +7,8 @@
  - https://zetawiki.com/wiki/Php.ini%EC%9D%98_%EC%9C%84%EC%B9%98
 ### Setting for file upload at PHP
  - https://mkwilson.tistory.com/114
+### JDK8 Setup in CentOS
+ - https://goddaehee.tistory.com/53?category=250744
 
 # Elastic search
 ### Installing in a Windows OS
