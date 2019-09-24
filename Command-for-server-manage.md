@@ -5,4 +5,5 @@ sudo service httpd restart
 {elasticseatch_home}/bin/elasticsearch
 
 if you want running background
+
 nohup {elasticseatch_home}/bin/elasticsearch
