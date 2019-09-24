@@ -15,6 +15,10 @@
  - https://sanghoon9939.tistory.com/52
 ### Basic Concepts, Compare with RDBS
  - https://victorydntmd.tistory.com/308
+### Installing in a CentOS
+ - https://soye0n.tistory.com/165
+### Elasticsearch memory problems
+ - https://stackoverflow.com/questions/29447434/elasticsearch-memory-problems
 
 # API
 ### NAVER : local API (1day, 25000 call)
