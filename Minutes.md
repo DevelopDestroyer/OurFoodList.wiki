@@ -1,3 +1,19 @@
+# 2. Publishing
+### Online Meeting / 2019.09.28
+* 목표 ~10/6까지 퍼블리싱 종료 
+* 각 페이지별 퍼블리싱 역할담당
+  - 이
+    - 로그인/회원가입
+    - 맛집 맵 페이지
+    - 맛집 세부정보 페이지
+  - 문
+    - 맛집 등록 페이지
+    - 내 정보/남 정보 페이지
+  - 헤더와 같은 기능은 각자 만들고 더 나은 것을 채택하자..
+* 퍼블리싱을 위한 템플릿 페이지
+  - 다운로드 : https://www.creative-tim.com/product/vue-now-ui-kit
+  - 데모 : https://demos.creative-tim.com/vue-now-ui-kit/#/
+
 # 1. Kickoff
 ### Offline Meeting / 2019.09.16
 * 기능명세 
