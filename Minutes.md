@@ -9,7 +9,7 @@
   - 문
     - 맛집 등록 페이지
     - 내 정보/남 정보 페이지
-  - 헤더와 같은 기능은 각자 만들고 더 나은 것을 채택하자..
+  - 헤더, 사이드바 같은 기능은 각자 만들고 더 나은 것을 채택하자..
 * 퍼블리싱을 위한 템플릿 페이지
   - 다운로드 : https://www.creative-tim.com/product/vue-now-ui-kit
   - 데모 : https://demos.creative-tim.com/vue-now-ui-kit/#/
