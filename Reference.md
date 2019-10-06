@@ -7,6 +7,8 @@
  - http://junil-hwang.com/blog/mvc-design-pattern-create/
 
 # Dev Enviroment Setting
+### EBS using volumes in EC2
+ - https://docs.aws.amazon.com/ko_kr/AWSEC2/latest/UserGuide/ebs-using-volumes.html
 ### How to setup LAMP
  - https://lhh3520.tistory.com/290
  - https://m.blog.naver.com/PostView.nhn?blogId=kimmingul&logNo=221057236518&proxyReferer=https%3A%2F%2Fwww.google.com%2F
