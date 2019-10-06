@@ -1,5 +1,5 @@
 ### Quick build "vue-now-ui-kit-master"
-해당 작업은 winx64에서 nodejs를 설치하여 수행하였음
+해당 작업은 win x64에서 nodejs를 설치한다음 cmd창을 실행하여 수행한다
 우선 vue-cli를 설치해준다.
 
  > npm install -g vue-cli
